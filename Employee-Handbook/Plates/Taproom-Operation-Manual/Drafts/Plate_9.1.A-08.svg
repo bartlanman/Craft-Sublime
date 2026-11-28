@@ -2,7 +2,7 @@
 <title>The Basic Manual - reusable plate master</title>
 <desc>Editable letter-size master, measured from pg1. Fonts: Noto Serif Condensed Bold and Liberation Mono. Replace placeholders before export.</desc>
 <defs>
-<style>.ink{fill:#1A1611}.rule{fill:none;stroke:#1A1611;stroke-width:.85}.fine{fill:none;stroke:#1A1611;stroke-width:.55}.heading{font-family:'Noto Serif Condensed','Noto Serif',serif;font-weight:700}.mono{font-family:'Liberation Mono',monospace}.center{text-anchor:middle}.red{fill:#A01910}.blue{fill:#262F60}</style>
+<style>.ink{fill:#1A1611}.rule{fill:none;stroke:#1A1611;stroke-width:.85}.fine{fill:none;stroke:#1A1611;stroke-width:.55}.heading{font-family:'Noto Serif Condensed','Noto Serif',serif;font-weight:700}.mono{font-family:'Liberation Mono',monospace}.center{text-anchor:middle}.red{fill:#A01910}.blue{fill:#262F60}.mono{font-weight:700}.mono:not(.red):not(.blue){fill:#152638}</style>
 <g id="registration" class="rule"><circle r="9"/><path d="M-15 0H15M0-15V15"/><circle r="3.4" fill="#1A1611"/></g>
 <g id="boss"><circle r="10.5" fill="#B9904C" stroke="#1A1611" stroke-width=".8"/><circle r="7.8" fill="none" stroke="#7E5F40" stroke-width="1"/><circle r="3.1" fill="#1A1611"/><circle r="1.2" fill="#FFF0CE"/></g>
 <g id="numeral-plaque"><rect width="30" height="22" fill="#B9904C" stroke="#1A1611" stroke-width=".85"/><rect x="2" y="2" width="26" height="18" fill="none" stroke="#7E5F40" stroke-width=".65"/><g fill="#1A1611"><circle cx="3.5" cy="3.5" r=".85"/><circle cx="26.5" cy="3.5" r=".85"/><circle cx="3.5" cy="18.5" r=".85"/><circle cx="26.5" cy="18.5" r=".85"/></g></g>
