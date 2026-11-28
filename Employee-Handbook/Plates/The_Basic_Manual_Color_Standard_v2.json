@@ -1,0 +1,47 @@
+{
+  "title": "THE BASIC MANUAL",
+  "version": "2.0",
+  "primary_reference": "Original nine plates; exact tokens below are authoritative; no paper texture.",
+  "colors": {
+    "parchment_base": {
+      "hex": "#F7D8A8",
+      "role": "Second graphic - principal paper ground"
+    },
+    "parchment_light": {
+      "hex": "#FFF0CE",
+      "role": "Second graphic - light center/highlight"
+    },
+    "engraving_black": {
+      "hex": "#1A1611",
+      "role": "Second graphic - lines and body text"
+    },
+    "oxyde_red": {
+      "hex": "#A01910",
+      "role": "Second graphic - large display title"
+    },
+    "aged_brass": {
+      "hex": "#B9904C",
+      "role": "Second graphic - metal ornament"
+    },
+    "brass_shadow": {
+      "hex": "#7E5F40",
+      "role": "Second graphic - aged shadow"
+    },
+    "identification_green": {
+      "hex": "#AFDD01",
+      "role": "Manual footer only - first graphic"
+    },
+    "revision_blue": {
+      "hex": "#262F60",
+      "role": "Manual footer only - first graphic"
+    }
+  },
+  "rules": [
+    "Use exact HEX fills and strokes in a reusable master; do not resample per plate.",
+    "Ground is solid #F7D8A8; optional flat inset #FFF0CE. No aging, grain, stains, fibers, distress, mottling or white background.",
+    "Green is reserved for the lower-left identification block; blue for lower-right outline and text on parchment fill.",
+    "Oxide red is selective emphasis; brass is reserved for small plaques and bosses.",
+    "Use the Master Production Protocol v2.0 for layout, typography, illustration and acceptance.",
+    "This file supersedes older color charts and instructions, including the aged-paper instruction printed on the original chart."
+  ]
+}
